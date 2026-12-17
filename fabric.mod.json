@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "zerox",
+  "version": "${version}",
+  "name": "ZERO X",
+  "description": "Material 3 dark ClickGUI client base for Minecraft 1.21.4 Fabric.",
+  "authors": [
+    "ZERO X"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.zerox.client.ZeroXClient"
+    ]
+  },
+  "mixins": [
+    "zerox.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
